@@ -1,0 +1,30 @@
+# Node
+node_modules/
+dist/
+
+# Rust / Tauri
+target/
+
+# Environment variables
+.env
+.env.*
+
+# Python environments
+.venv/
+venv/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
