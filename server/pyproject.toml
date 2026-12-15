@@ -9,6 +9,11 @@ authors = [
 requires-python = ">=3.14"
 dependencies = [
     "fastapi>=0.168.0",
+    "huggingface-hub[cli]>=2.7.0",
+    "llama-cpp-python>=0.3.38",
+    "mysql>=0.0.3",
+    "pydantic>=2.14.4",
+    "sqlalchemy>=2.1.10",
     "uvicorn>=0.57.0",
 ]
 
